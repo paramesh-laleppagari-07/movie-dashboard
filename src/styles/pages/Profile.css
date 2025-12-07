@@ -1,0 +1,102 @@
+/* =========================
+   PROFILE PAGE
+========================= */
+/* Profile Page - Centered */
+.profile-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #d0f0fd; /* light blue */
+  font-family: 'Arial', sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Profile Card */
+.profile-card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+  width: 450px;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Center Card optional gradient bar */
+.center-card {
+  border-left: 6px solid #00acc1;
+}
+
+/* Profile Texts */
+.profile-name {
+  font-size: 26px;
+  font-weight: bold;
+  color: #00796b;
+  margin-bottom: 10px;
+}
+
+.profile-card p {
+  font-size: 16px;
+  color: #333;
+  margin: 5px 0;
+}
+
+/* Buttons */
+.profile-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.btn-primary {
+  background-color: #00796b;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #004d40;
+}
+
+.btn-secondary {
+  background-color: #b0bec5;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background-color: #78909c;
+}
+
+/* Inputs (Edit Mode) */
+.profile-card input,
+.profile-card select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .profile-card {
+    width: 90%;
+    padding: 20px;
+  }
+}

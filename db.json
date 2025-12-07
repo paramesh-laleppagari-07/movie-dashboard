@@ -1,0 +1,14 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Inception",
+      "genre": "Sci-Fi, Thriller",
+      "rating": 9,
+      "releaseYear": 2010,
+      "posterUrl": "https://example.com/inception.jpg",
+      "trailerUrl": "https://youtube.com/inception",
+      "description": "A thief who steals corporate secrets using dream-sharing technology."
+    }
+  ]
+}

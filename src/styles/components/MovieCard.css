@@ -1,0 +1,83 @@
+.movie-card {
+  background: #1f1f1f;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.movie-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+}
+
+/* Poster */
+.movie-thumb {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 14px 14px 0 0;
+}
+
+/* Movie Info */
+.movie-info {
+  padding: 15px;
+}
+
+.movie-info h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.movie-info p {
+  margin: 6px 0;
+  color: #ccc;
+  font-size: 15px;
+}
+
+/* Buttons */
+.movie-buttons {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+/* Watch Trailer Button */
+.watch-btn {
+  flex: 1;
+  padding: 8px 10px;
+  background: #e50914;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.watch-btn:hover {
+  background: #b70710;
+}
+
+/* View Details Button */
+.view-btn {
+  flex: 1;
+  padding: 8px 10px;
+  background: #f5c542;
+  color: #222;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.view-btn:hover {
+  background: #d4a934;
+}

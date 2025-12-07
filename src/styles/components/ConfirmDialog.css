@@ -1,0 +1,118 @@
+/* CONFIRM DIALOG */
+.confirm {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.confirm-box {
+    background: linear-gradient(180deg, #071022 0%, #0b1530 100%);
+    padding: 24px 28px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7);
+}
+
+.confirm-box p {
+    margin: 0 0 20px 0;
+    font-size: 16px;
+    color: #EEE;
+}
+
+.confirm-actions {
+    display: flex;
+    justify-content: space-around;
+    gap: 12px;
+}
+
+.confirm-actions .btn,
+.confirm-actions .btn-danger {
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s ease;
+    min-width: 100px;
+}
+
+.confirm-actions .btn {
+    background: rgba(255, 255, 255, 0.05);
+    color: #EEE;
+}
+
+.confirm-actions .btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.confirm-actions .btn-danger {
+    background: var(--accent);
+    color: #fff;
+}
+
+.confirm-actions .btn-danger:hover {
+    background: #d10b0b;
+}
+
+
+/* FILTERS BAR */
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.filters input {
+    padding: 10px 14px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #EEE;
+    font-size: 14px;
+    min-width: 120px;
+    transition: 0.2s ease;
+}
+
+.filters input:focus {
+    border-color: var(--accent);
+    outline: none;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.filters .btn-primary {
+    padding: 10px 18px;
+    background: var(--accent);
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.filters .btn-primary:hover {
+    background: #d10b0b;
+}
+
+@media (max-width: 600px) {
+    .filters {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .filters input {
+        width: 100%;
+    }
+    
+    .filters .btn-primary {
+        width: 100%;
+    }
+}

@@ -1,0 +1,156 @@
+/* =========================================================
+   🔵 GLOBAL CONTEXT STYLING  
+   Applies to: AuthContext, MoviesContext, ProtectedRoute
+   ========================================================= */
+
+/* --- Loading Animation --- */
+.loading {
+  width: 100%;
+  padding: 40px 0;
+  text-align: center;
+  font-size: 1.4rem;
+  color: #fff;
+  animation: fadePulse 1.6s infinite;
+}
+
+@keyframes fadePulse {
+  0% { opacity: 0.4; }
+  50% { opacity: 1; }
+  100% { opacity: 0.4; }
+}
+
+/* --- Error Message --- */
+.error,
+.ctx-error {
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin: 10px 0;
+  background: rgba(255, 83, 83, 0.15);
+  border-left: 4px solid #ff5252;
+  color: #ff8b8b;
+  font-size: 0.95rem;
+  backdrop-filter: blur(4px);
+}
+
+/* --- Success Message --- */
+.success,
+.ctx-success {
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin: 10px 0;
+  background: rgba(0, 255, 140, 0.1);
+  border-left: 4px solid #00e676;
+  color: #00ffa6;
+  font-size: 0.95rem;
+}
+
+/* --- Protected Route Notice (optional) --- */
+.protected-warning {
+  width: 100%;
+  text-align: center;
+  padding: 40px 10px;
+  color: #ff6868;
+  font-size: 1.2rem;
+  font-weight: 500;
+  animation: shake 0.4s ease;
+}
+
+@keyframes shake {
+  0%,100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  50% { transform: translateX(4px); }
+  75% { transform: translateX(-4px); }
+}
+
+/* =========================================================
+   🔵 AUTH CONTEXT UI HELPERS 
+   ========================================================= */
+
+/* Logout Button Style (if used globally) */
+.btn-logout {
+  background: #ff4444;
+  color: #fff;
+  padding: 10px 18px;
+  margin-top: 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-logout:hover {
+  background: #ff2222;
+  transform: translateY(-2px);
+}
+
+/* Profile image loading */
+.profile-loading {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  animation: fadePulse 1.8s infinite;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* =========================================================
+   🔵 MOVIES CONTEXT STYLING  
+   Applies when fetching movies
+   ========================================================= */
+
+.movies-loading {
+  width: 100%;
+  text-align: center;
+  padding: 30px 0;
+  font-size: 1.3rem;
+  color: #8ecbff;
+  animation: fadePulse 1.4s infinite;
+}
+
+/* Error screen for movie API */
+.movies-error {
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 700px;
+  background: rgba(255, 66, 66, 0.1);
+  border: 1px solid rgba(255, 66, 66, 0.3);
+  border-radius: 10px;
+  color: #ff8a8a;
+  backdrop-filter: blur(5px);
+  text-align: center;
+}
+
+/* Refresh button after load error */
+.refresh-btn {
+  padding: 10px 16px;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.refresh-btn:hover {
+  background: #0063d6;
+  transform: translateY(-2px);
+}
+
+/* =========================================================
+   🔵 SMALL GLOBAL UTILITIES  
+   Shared across context usage
+   ========================================================= */
+
+.muted {
+  opacity: 0.7;
+  font-size: 0.9rem;
+}
+
+.center {
+  text-align: center;
+}
+
+.hidden {
+  display: none !important;
+}

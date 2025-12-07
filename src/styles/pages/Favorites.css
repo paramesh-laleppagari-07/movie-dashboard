@@ -1,0 +1,16 @@
+/* =========================
+   FAVORITES PAGE
+========================= */
+.favorites-page {
+  padding: 32px 20px;
+}
+
+.favorites-page h2 {
+  margin-bottom: 20px;
+}
+
+.favorites-page .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}

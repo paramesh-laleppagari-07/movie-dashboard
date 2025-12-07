@@ -1,0 +1,28 @@
+.filters-bar {
+  display: flex;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.filters-bar input {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  flex: 1;
+}
+
+.btn-apply {
+  background-color: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-apply:hover {
+  opacity: 0.85;
+}

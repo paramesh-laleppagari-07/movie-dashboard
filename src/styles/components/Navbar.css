@@ -1,0 +1,181 @@
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+    background: linear-gradient(90deg, var(--bg-2) 0%, var(--bg) 100%);
+    position:fixed;
+    position: sticky;
+    /* position: fixed; */
+    
+    top: 0;
+    z-index: 100;
+    color: #fff;
+    font-family: Inter, system-ui, Arial;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+/* KEEP LEFT + RIGHT SECTIONS SAME */
+.nav-left, 
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* FIX: prevent buttons from hiding */
+.nav-right {
+    flex-wrap: nowrap;
+}
+
+/* LOGO */
+.logo {
+    font-weight: 700;
+    font-size: 26px;
+    color: var(--accent);
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+/* NAV LINKS */
+.nav-link {
+    color: #dbe7f2;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--gold);
+}
+
+/* SEARCH BOX */
+.nav-search {
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: var(--glass);
+    color: #fff;
+    font-size: 14px;
+    margin-right: 8px;
+}
+
+.nav-search::placeholder {
+    color: var(--muted);
+}
+
+/* BUTTONS (FIXED & IMPROVED) */
+.btn-login, 
+.btn-register, 
+.btn-logout-small {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;            /* prevents breaking */
+    display: inline-flex;           /* stops collapsing */
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.3s ease;
+}
+
+.btn-register {
+    background: var(--gold);
+    color: #000;
+}
+
+.btn-login:hover, 
+.btn-register:hover, 
+.btn-logout-small:hover {
+    opacity: 0.85;
+}
+
+/* MINI PROFILE */
+/* PROFILE + LOGOUT WRAPPER */
+.profile-section {
+    display: flex;
+    align-items: center;
+    gap: 12px; /* space between profile and logout */
+}
+
+/* PROFILE MINI BADGE */
+.profile-mini {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 12px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    white-space: nowrap;
+    transition: background 0.3s ease, transform 0.2s;
+}
+
+.profile-mini:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-1px);
+}
+
+
+/* MOBILE MENU TOGGLE */
+.nav-toggle {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* MOBILE DROPDOWN */
+.nav-mobile {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 16px;
+    background: var(--bg-2);
+    padding: 16px;
+    border-radius: 8px;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.nav-mobile a, 
+.nav-mobile button {
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.nav-mobile button {
+    border: none;
+    cursor: pointer;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .nav-left, 
+    .nav-right {
+        display: none;
+    }
+
+    .nav-toggle {
+        display: block;
+    }
+
+    .nav-mobile {
+        display: flex;
+    }
+}
